@@ -56,3 +56,4 @@ Co-authored research paper presented at the IEEE International Conference on Adv
 ## Connect with Me
 
 [LinkedIn](https://www.linkedin.com/in/danusha-sivathasan/) | [GitHub](https://github.com/danusha2021) | [Email](mailto:danushasivathasan@gmail.com)
+🌐 [Personal Portfolio](https://danusha-sivathasan.vercel.app)
